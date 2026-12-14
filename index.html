@@ -1,0 +1,31 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Josh • Classic Gamer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#020416;color:white;display:grid;place-items:center;height:100dvh;font-family:Arial,sans-serif;overflow:hidden;touch-action:none;user-select:none}
+main{width:min(100vw,177.7778dvh);aspect-ratio:16/9;position:relative;container-type:inline-size;background:url(cover.png) center/cover}
+canvas,section{position:absolute;inset:0;width:100%;height:100%}
+section{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-left:7%;background:#020720ca;gap:1.2cqw}
+[hidden]{display:none!important}#home{background:none;padding-left:6%;gap:0}
+strong{font:bold italic 1.55cqw Arial;letter-spacing:.42cqw;color:#6af7ff;display:flex;align-items:center;gap:1cqw}
+strong:before,strong:after{content:"";background:#53eeff;width:5cqw;height:.22cqw;transform:skew(-30deg)}
+h1{margin:1cqw 0 3.6cqw;transform:skew(-12deg) rotate(-4deg);font:1000 8.45cqw/.84 'Arial Black',Arial;letter-spacing:-.55cqw;filter:drop-shadow(0 .45cqw #174597) drop-shadow(0 .35cqw #090c35)}
+h1 span{display:block;background:linear-gradient(white 35%,#a0eaff 63%,white);background-clip:text;color:transparent;-webkit-text-stroke:.15cqw white}
+h1 span+span{font-size:9.55cqw;background-image:linear-gradient(#fff592,#ffba22 45%,#ff5015 85%);-webkit-text-stroke-color:#ffce50;filter:drop-shadow(0 .35cqw #aa2021)}
+button{cursor:pointer;background:#081536cc;color:white;border:.13cqw solid #44659b;padding:1cqw 2cqw;font:900 italic 1.4cqw Arial;letter-spacing:.1cqw;transform:skew(-10deg);min-width:20cqw;text-transform:uppercase}
+button:hover,button:focus-visible{border-color:cyan;color:cyan;outline:none}
+.primary{background:#5efaff;color:#04132d;border-color:white;box-shadow:0 .35cqw #1475a4,0 0 2cqw #00eaff55;margin-bottom:1.3cqw}
+.primary:hover,.primary:focus-visible{background:white;color:#073469}
+small{font:bold 1cqw monospace;letter-spacing:.12cqw;color:#a8c5ea;margin-top:2cqw}
+nav{position:absolute;right:2%;top:3%;display:flex;gap:.6cqw}nav button{min-width:0;padding:.6cqw 1cqw;font-size:1cqw}
+h2{font:900 italic 4cqw Arial;margin:0}p{font:bold 1.4cqw/1.8 Arial;color:#abedff;margin:0;white-space:pre-line}
+#options{display:grid;grid-template-columns:auto auto;gap:1cqw}
+#testMode{display:flex;align-items:center;gap:.8cqw;font:bold 1.45cqw Arial;color:#76faff;cursor:pointer}
+#invulnerable{width:1.65cqw;height:1.65cqw;accent-color:#56f6ff;cursor:pointer}
+</style>
+<main><canvas width="1920" height="1080"></canvas>
+<section id="home"><strong>JOSH'S</strong><h1><span>CLASSIC</span><span>GAMER</span></h1>
+<button class="primary" onclick="start(0)">▶ &nbsp; Start game</button>
+<button onclick="selectStage()">Stage select</button>
+<small id="best"></small></section>
+<section hidden id="panel"><h2></h2><p></p><label id="testMode" hidden><input id="invulnerable" type="checkbox" checked>Invulnerability</label><div id="options"></div></section>
+<nav><button id="sound" onclick="toggle()">♫ Sound on</button><button id="help" onclick="guide()">? Controls</button></nav>
+</main><script src="game.js"></script>

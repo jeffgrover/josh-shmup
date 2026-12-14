@@ -1,0 +1,5 @@
+const fs=require('fs')
+const read=path=>fs.readFileSync(path,'utf8')
+const embed=name=>'data:image/png;base64,'+fs.readFileSync(name+'.png').toString('base64')
+const code=read('game.js').replace("src+'.png'","src").replace(/img\('(\w+)'\)/g,(_,name)=>"img('"+embed(name)+"')")
+fs.writeFileSync('Classic Gamer.html',read('index.html').replace('cover.png',embed('cover')).replace('<script src="game.js"></script>',()=>'<script>'+code+'</script>'))
