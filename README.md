@@ -1,10 +1,14 @@
 # Josh’s Classic Gamer
 
-A ten-stage arcade shoot ’em up with breakable boss weapons, collectible upgrades, and a final showdown with Josh.
+**[Play in your browser](https://jeffgrover.github.io/josh-shmup/)**
 
-## Play
+A ten-stage arcade shoot ’em up starring Josh, the self-proclaimed Classic Gamer. Upgrade your ship, shoot down incoming missiles, and take apart each boss one weapon at a time. In the final showdown, even Josh’s glasses are fair game.
 
-Open [Classic Gamer.html](Classic%20Gamer.html) locally in a browser to play offline. For a hosted game, serve this directory as a static site. GitHub Pages can publish the root of the `main` branch directly.
+[![Josh’s Classic Gamer title screen with Josh, a starfighter, and the Start Game and Stage Select buttons](startup.jpg)](https://jeffgrover.github.io/josh-shmup/)
+
+To play offline, download [Classic Gamer.html](Classic%20Gamer.html) and open it in your browser.
+
+## Controls
 
 | Action | Control |
 | --- | --- |
